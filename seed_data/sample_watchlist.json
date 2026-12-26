@@ -1,0 +1,114 @@
+[
+    {
+        "plate_number": "TN 07 CB 4821",
+        "category": "Stolen Vehicle",
+        "priority": "Critical",
+        "status": "Active",
+        "validity": "2026-12-31T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 38 B 9999",
+        "category": "Wanted Criminal",
+        "priority": "Critical",
+        "status": "Active",
+        "validity": "2027-01-15T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 59 AB 1008",
+        "category": "Tax Evasion / Commercial Overload",
+        "priority": "High",
+        "status": "Active",
+        "validity": "2026-10-30T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 70 K 3321",
+        "category": "Expired Permit / Route Violation",
+        "priority": "Medium",
+        "status": "Active",
+        "validity": "2026-09-30T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 01 AX 9912",
+        "category": "Suspicious Movement Pattern",
+        "priority": "High",
+        "status": "Active",
+        "validity": "2026-11-01T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 45 CZ 5566",
+        "category": "Speeding Repeat Violator",
+        "priority": "Medium",
+        "status": "Active",
+        "validity": "2026-10-15T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 10 W 8890",
+        "category": "Unpaid Traffic Fines (Multiple)",
+        "priority": "Low",
+        "status": "Active",
+        "validity": "2026-12-01T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 09 BK 2468",
+        "category": "Illegal Goods Transport",
+        "priority": "High",
+        "status": "Active",
+        "validity": "2026-11-30T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 23 AP 6001",
+        "category": "Fake Plate Suspicion",
+        "priority": "Critical",
+        "status": "Active",
+        "validity": "2027-03-31T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 14 D 7711",
+        "category": "Stolen Vehicle",
+        "priority": "High",
+        "status": "Active",
+        "validity": "2026-10-01T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 30 AH 4141",
+        "category": "No Helmet / Signal Jumping",
+        "priority": "Low",
+        "status": "Inactive",
+        "validity": "2026-08-31T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 02 BB 5050",
+        "category": "VIP Convoy Clearance Flag",
+        "priority": "Medium",
+        "status": "Active",
+        "validity": "2026-12-31T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 07 CA 1234",
+        "category": "Insurance Fraud Investigation",
+        "priority": "Medium",
+        "status": "Active",
+        "validity": "2026-11-15T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 58 X 6543",
+        "category": "Hit and Run Suspect",
+        "priority": "Critical",
+        "status": "Active",
+        "validity": "2027-02-28T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 66 C 1122",
+        "category": "Interstate Checkpost Flag",
+        "priority": "High",
+        "status": "Active",
+        "validity": "2026-10-20T23:59:59+05:30"
+    },
+    {
+        "plate_number": "TN 05 AT 3456",
+        "category": "Pollution Certificate Expired",
+        "priority": "Low",
+        "status": "Expired",
+        "validity": "2026-07-01T23:59:59+05:30"
+    }
+]

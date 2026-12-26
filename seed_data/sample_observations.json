@@ -1,0 +1,200 @@
+[
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999001",
+        "camera_id": "11111111-1111-4111-a111-111111111101",
+        "plate_number": "TN 07 CB 4821",
+        "timestamp": "2026-09-10T08:15:22+05:30",
+        "location": "POINT(80.2462 12.9815)",
+        "ocr_confidence": 0.9850,
+        "vehicle_type": "Sedan",
+        "direction": "Southbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9001.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999002",
+        "camera_id": "11111111-1111-4111-a111-111111111102",
+        "plate_number": "TN 07 CB 4821",
+        "timestamp": "2026-09-10T08:35:45+05:30",
+        "location": "POINT(80.2279 12.9010)",
+        "ocr_confidence": 0.9720,
+        "vehicle_type": "Sedan",
+        "direction": "Southbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9002.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999003",
+        "camera_id": "11111111-1111-4111-a111-111111111103",
+        "plate_number": "TN 01 AX 9912",
+        "timestamp": "2026-09-10T09:02:10+05:30",
+        "location": "POINT(80.2520 12.9064)",
+        "ocr_confidence": 0.9610,
+        "vehicle_type": "SUV",
+        "direction": "Southbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9003.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999004",
+        "camera_id": "11111111-1111-4111-a111-111111111104",
+        "plate_number": "TN 01 AX 9912",
+        "timestamp": "2026-09-10T09:48:30+05:30",
+        "location": "POINT(80.1927 12.6269)",
+        "ocr_confidence": 0.9450,
+        "vehicle_type": "SUV",
+        "direction": "Southbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9004.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999005",
+        "camera_id": "11111111-1111-4111-a111-111111111105",
+        "plate_number": "TN 38 BL 7734",
+        "timestamp": "2026-09-10T10:12:05+05:30",
+        "location": "POINT(80.2021 13.0067)",
+        "ocr_confidence": 0.9910,
+        "vehicle_type": "Hatchback",
+        "direction": "Northbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9005.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999006",
+        "camera_id": "11111111-1111-4111-a111-111111111106",
+        "plate_number": "TN 59 AB 1008",
+        "timestamp": "2026-09-10T10:40:19+05:30",
+        "location": "POINT(80.1275 12.9229)",
+        "ocr_confidence": 0.9320,
+        "vehicle_type": "Truck",
+        "direction": "Southbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9006.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999007",
+        "camera_id": "11111111-1111-4111-a111-111111111107",
+        "plate_number": "TN 59 AB 1008",
+        "timestamp": "2026-09-10T11:25:50+05:30",
+        "location": "POINT(79.9757 12.6939)",
+        "ocr_confidence": 0.9280,
+        "vehicle_type": "Truck",
+        "direction": "Southbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9007.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999008",
+        "camera_id": "22222222-2222-4222-a222-222222222201",
+        "plate_number": "TN 45 CZ 5566",
+        "timestamp": "2026-09-10T11:50:11+05:30",
+        "location": "POINT(76.9814 11.0094)",
+        "ocr_confidence": 0.9880,
+        "vehicle_type": "Motorcycle",
+        "direction": "Eastbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9008.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999009",
+        "camera_id": "22222222-2222-4222-a222-222222222202",
+        "plate_number": "TN 45 CZ 5566",
+        "timestamp": "2026-09-10T12:05:34+05:30",
+        "location": "POINT(77.0345 11.0427)",
+        "ocr_confidence": 0.9790,
+        "vehicle_type": "Motorcycle",
+        "direction": "Eastbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9009.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999010",
+        "camera_id": "22222222-2222-4222-a222-222222222203",
+        "plate_number": "TN 70 K 3321",
+        "timestamp": "2026-09-10T12:30:00+05:30",
+        "location": "POINT(76.9922 10.9984)",
+        "ocr_confidence": 0.9540,
+        "vehicle_type": "Bus",
+        "direction": "Eastbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9010.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999011",
+        "camera_id": "33333333-3333-4333-a333-333333333301",
+        "plate_number": "TN 10 W 8890",
+        "timestamp": "2026-09-10T13:10:45+05:30",
+        "location": "POINT(78.1256 9.9298)",
+        "ocr_confidence": 0.9950,
+        "vehicle_type": "Sedan",
+        "direction": "Northbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9011.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999012",
+        "camera_id": "33333333-3333-4333-a333-333333333302",
+        "plate_number": "TN 09 BK 2468",
+        "timestamp": "2026-09-10T13:42:18+05:30",
+        "location": "POINT(78.1560 9.9482)",
+        "ocr_confidence": 0.9410,
+        "vehicle_type": "LCV",
+        "direction": "Eastbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9012.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999013",
+        "camera_id": "44444444-4444-4444-a444-444444444401",
+        "plate_number": "TN 23 AP 6001",
+        "timestamp": "2026-09-10T14:05:00+05:30",
+        "location": "POINT(78.6974 10.7905)",
+        "ocr_confidence": 0.9670,
+        "vehicle_type": "SUV",
+        "direction": "Southbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9013.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999014",
+        "camera_id": "44444444-4444-4444-a444-444444444402",
+        "plate_number": "TN 14 D 7711",
+        "timestamp": "2026-09-10T14:28:12+05:30",
+        "location": "POINT(78.6946 10.8291)",
+        "ocr_confidence": 0.9820,
+        "vehicle_type": "Sedan",
+        "direction": "Westbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9014.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999015",
+        "camera_id": "55555555-5555-4555-a555-555555555501",
+        "plate_number": "TN 30 AH 4141",
+        "timestamp": "2026-09-10T14:50:55+05:30",
+        "location": "POINT(78.1460 11.6643)",
+        "ocr_confidence": 0.9580,
+        "vehicle_type": "Motorcycle",
+        "direction": "Northbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9015.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999016",
+        "camera_id": "66666666-6666-4666-a666-666666666601",
+        "plate_number": "TN 02 BB 5050",
+        "timestamp": "2026-09-10T15:05:10+05:30",
+        "location": "POINT(77.8005 12.7409)",
+        "ocr_confidence": 0.9900,
+        "vehicle_type": "SUV",
+        "direction": "Southbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9016.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999017",
+        "camera_id": "77777777-7777-4777-a777-777777777701",
+        "plate_number": "TN 07 CA 1234",
+        "timestamp": "2026-09-10T15:20:30+05:30",
+        "location": "POINT(79.1378 12.9702)",
+        "ocr_confidence": 0.8950,
+        "vehicle_type": "Car",
+        "direction": "Northbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9017.jpg"
+    },
+    {
+        "observation_id": "99999999-9999-4999-a999-999999999018",
+        "camera_id": "88888888-8888-4888-a888-888888888801",
+        "plate_number": "TN 38 B 9999",
+        "timestamp": "2026-09-10T15:30:00+05:30",
+        "location": "POINT(79.1165 10.7634)",
+        "ocr_confidence": 0.9730,
+        "vehicle_type": "Luxury Sedan",
+        "direction": "Westbound",
+        "image_ref": "s3://anpr-captures/tn/2026-09-10/obs_9018.jpg"
+    }
+]
